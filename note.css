@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding:0;
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,81,100..900;1,81,100..900&display=swap');
+    display:-moz-grid-group;
+    background:linear-gradient(to right,violet,blue);
+}
+.container{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin:1rem;
+    padding:1rem;
+    color:azure;
+}
+.main-logo{
+    width:35px;
+}
+.header{
+    text-align: start;
+    font-size: 1.5rem;
+    position: relative;
+}
+h4{
+    font-size: 15px;
+}
+.notelogo{
+    width:25px;
+    background: none;
+    
+}
+.Notes{
+    text-align: start;
+    margin:2rem;
+    background:none;
+    padding:1rem;
+    font-size: 1.2rem;
+}
+h2{
+    background: none;
+}
+.btn{
+    width:50px;
+    height:40px;
+    border-radius: 20px;
+    border-style: none;
+    transition:cubic-bezier(0.075, 0.82, 0.165, 1);
+    position:relative;
+    left:3rem;
+    transition: width 0.4s ease-in-out,background-color 0.4s ease-in-out ;
+    opacity: 1;
+    margin:5px;
+    text-wrap: 5px;
+    background:none;
+    font-size: 13px;
+    color:white;
+    background:linear-gradient(to top,rgb(107, 107, 226),violet);
+}
+.btn:hover{
+    width:100px;
+    height:40px;
+    cursor: pointer;
+    transition-delay: 10px;
+    opacity: 2;
+}
+.add-int{
+    background: none;
+    display:flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    height: 100%;
+}
+.int{
+    background: none;
+    margin:2rem;
+    padding:4px;
+    height:5rem;
+    width:calc(33.33% );
+    box-shadow: border-box;
+    background-color: white;
+    position:relative;
+    color:black;
+    left:7rem;
+    border-radius: 10px;
+    border-style: none;
+    text-align:start;
+}
+.basket{
+    background: none;
+    width:25px;
+    position:absolute;
+    right:5px;
+    transition: 0.5s ease-in;
+}
+.pencil{
+    background:none;
+    width:30px;
+    position: absolute;
+    right: 25px;
+}
